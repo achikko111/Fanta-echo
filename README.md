@@ -2,7 +2,7 @@
 
 白噪音 / 冥想声景播放器，内置「繁星」（115 条短环境音多轨混音）与「银河」（5 条长曲 + 38 张 O Relax 专辑）两页。Android，arm64。
 
-**当前版本：1.6.0（build 17）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.0-17/fanta_echo-1.6.0%2B17-arm64.apk)
+**当前版本：1.6.1（build 18）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.1-18/fanta_echo-1.6.1%2B18-arm64.apk)
 
 ## 安装说明
 
@@ -28,7 +28,8 @@
 | 1.2.0 | 13 | 301.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.2.0-13/fanta_echo-1.2.0%2B13-arm64.apk) | 38 张 O Relax 专辑原样替换官方原始文件；定时关闭上限 3h；修复数分钟静默停止 |
 | 1.3.0 | 14 | 301.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.3.0-14/fanta_echo-1.3.0%2B14-arm64.apk) | 取消交叉淡化，改单播放器 LoopMode.one gapless 循环，连续不重叠无间隙 |
 | 1.4.0 | 15 | 301.7 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.4.0-15/fanta_echo-1.4.0%2B15-arm64.apk) | 底栏可伸展并显示正在播放；后台播放与系统媒体通知；预设支持银河曲目；图标 Q 弹收窄 |
-| 1.6.0 **当前** | 17 | 301.8 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.0-17/fanta_echo-1.6.0%2B17-arm64.apk) | 系统媒体控制修复：通知通道改为 DEFAULT 重要性（旧通道 LOW 不显示状态栏图标）、补回被资源压缩删除的 7 个通知按钮图标、主动申请通知权限；导航栏图标圆与胶囊端头改为同心同径 |
+| 1.6.1 **当前** | 18 | 301.8 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.1-18/fanta_echo-1.6.1%2B18-arm64.apk) | 修复导航栏滑块溢出胶囊：描边从 Container 的 decoration 剥离为独立层，内容区恢复完整 62dp；滑块与两端圆弧严格同径同心，短条与长条、左端与右端四种形态实测间距 0 |
+| 1.6.0 | 17 | 301.8 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.0-17/fanta_echo-1.6.0%2B17-arm64.apk) | 系统媒体控制修复：通知通道改为 DEFAULT 重要性（旧通道 LOW 不显示状态栏图标）、补回被资源压缩删除的 7 个通知按钮图标、主动申请通知权限；导航栏图标圆与胶囊端头改为同心同径 |
 | 1.5.0 | 16 | 301.7 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.5.0-16/fanta_echo-1.5.0%2B16-arm64.apk) | 修复三项后台播放问题：通知栏/锁屏媒体控制正常出现；壁纸不再抢音频焦点，播放不再中途停止；退出与重进应用不中断播放 |
 
 ## 校验值
@@ -36,6 +37,7 @@
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
+5ab9b45f4a859f9dd8da055b33df66b4eaa48349e7266d320de60c72d7651534  fanta_echo-1.6.1+18-arm64.apk
 7d3805105b032e256e7c9dd1a65f752fe0087530d255c78de1ebdc2eb2a09adc  fanta_echo-1.6.0+17-arm64.apk
 9587c58bcc14618fce1b0da5de3757f8e85305404a77be6b38b04fa763f95065  fanta_echo-1.5.0+16-arm64.apk
 ```
