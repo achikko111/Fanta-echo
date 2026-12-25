@@ -2,7 +2,7 @@
 
 白噪音 / 冥想声景播放器，内置「繁星」（115 条短环境音多轨混音）与「银河」（5 条长曲 + 38 张 O Relax 专辑）两页。Android，arm64。
 
-**当前版本：2.0.1（build 20）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.0.1-20/fanta_echo-2.0.1%2B20-arm64.apk)
+**当前版本：2.1.0（build 21）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.1.0-21/fanta_echo-2.1.0%2B21-arm64.apk)
 
 ## 安装说明
 
@@ -11,7 +11,7 @@
 - 全部版本签名一致（SHA-1 `cc536f3e22f2ae1baea1d605b3b30d45a58ed80f`），可直接覆盖安装，不必先卸载。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（16 个）
+## 全部版本（17 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -28,7 +28,8 @@
 | 1.2.0 | 13 | 301.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.2.0-13/fanta_echo-1.2.0%2B13-arm64.apk) | 38 张 O Relax 专辑原样替换官方原始文件；定时关闭上限 3h；修复数分钟静默停止 |
 | 1.3.0 | 14 | 301.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.3.0-14/fanta_echo-1.3.0%2B14-arm64.apk) | 取消交叉淡化，改单播放器 LoopMode.one gapless 循环，连续不重叠无间隙 |
 | 1.4.0 | 15 | 301.7 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.4.0-15/fanta_echo-1.4.0%2B15-arm64.apk) | 底栏可伸展并显示正在播放；后台播放与系统媒体通知；预设支持银河曲目；图标 Q 弹收窄 |
-| 2.0.1 **当前** | 20 | 301.6 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.0.1-20/fanta_echo-2.0.1%2B20-arm64.apk) | 音频互斥与蓝牙断开自动停止：识别蓝牙/外放输出，蓝牙断开时硬停并释放焦点；其他视频/音频应用抢占焦点一律停止共播（含 MAY_DUCK 升级为 pause），不自动恢复；无需新权限与依赖 |
+| 2.1.0 **当前** | 21 | 293.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.1.0-21/fanta_echo-2.1.0%2B21-arm64.apk) | 清理无引用的 35 条 O Relax MP4 视频壁纸（assets/videos 与 pubspec 声明、Wallpaper.assets 清单同步移除），包体积减少约 8.15 MiB；背景、动效、播放与音频互斥规则与 2.0.1 完全一致 |
+| 2.0.1 | 20 | 301.6 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.0.1-20/fanta_echo-2.0.1%2B20-arm64.apk) | 音频互斥与蓝牙断开自动停止：识别蓝牙/外放输出，蓝牙断开时硬停并释放焦点；其他视频/音频应用抢占焦点一律停止共播（含 MAY_DUCK 升级为 pause），不自动恢复；无需新权限与依赖 |
 | 2.0.0 | 19 | 301.6 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.0.0-19/fanta_echo-2.0.0%2B19-arm64.apk) | 低饱和马卡龙改版：奶油米白+粉彩配色、圆润浮窗；底栏保持同心圆双图标但重点色改用内圈（外圈描边恒在、两框同心）；主页不再显示正在播放条，长按底栏呼出混音台，新增一键「全部关闭」；再次点击预设只关闭该组合内音轨；繁星/银河删除两侧汉字索引列并居中 |
 | 1.6.1 | 18 | 301.8 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.1-18/fanta_echo-1.6.1%2B18-arm64.apk) | 修复导航栏滑块溢出胶囊：描边从 Container 的 decoration 剥离为独立层，内容区恢复完整 62dp；滑块与两端圆弧严格同径同心，短条与长条、左端与右端四种形态实测间距 0 |
 | 1.6.0 | 17 | 301.8 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v1.6.0-17/fanta_echo-1.6.0%2B17-arm64.apk) | 系统媒体控制修复：通知通道改为 DEFAULT 重要性（旧通道 LOW 不显示状态栏图标）、补回被资源压缩删除的 7 个通知按钮图标、主动申请通知权限；导航栏图标圆与胶囊端头改为同心同径 |
@@ -39,6 +40,7 @@
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
+be04728230f516243df0c91e886cea2eacc705b48969d0eb733e0a54c7281d23  fanta_echo-2.1.0+21-arm64.apk
 d18818849056ecc6ee36f79e197b2585640b52b3d3bb0ce7127d9b297e50efeb  fanta_echo-2.0.1+20-arm64.apk
 7c57456b8c603171c64828b606ef7403c9487c13644c7ef6463e9223f9d2bec5  fanta_echo-2.0.0+19-arm64.apk
 5ab9b45f4a859f9dd8da055b33df66b4eaa48349e7266d320de60c72d7651534  fanta_echo-1.6.1+18-arm64.apk
