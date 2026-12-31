@@ -2,7 +2,7 @@
 
 白噪音 / 冥想声景播放器，内置「繁星」（115 条短环境音多轨混音）与「银河」（5 条长曲 + 38 张 O Relax 专辑）两页。Android，arm64。
 
-**当前版本：2.2.0（build 22）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.0-22/fanta_echo-2.2.0%2B22-arm64.apk)
+**当前版本：2.2.1（build 23）** ・ [下载 APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.1-23/fanta_echo-2.2.1%2B23-arm64.apk)
 
 ## 安装说明
 
@@ -11,13 +11,14 @@
 - 全部版本签名一致（SHA-1 `cc536f3e22f2ae1baea1d605b3b30d45a58ed80f`），可直接覆盖安装，不必先卸载。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（18 个）
+## 全部版本（19 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
 | 版本 | 构建 | 大小 | 下载 | 说明 |
 |---|---|---|---|---|
-| 2.2.0 **当前** | 22 | 293.3 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.0-22/fanta_echo-2.2.0%2B22-arm64.apk) | 应用图标换成耳机云朵插画（底色 #6170E6，主体居中）；其余界面、动效与播放逻辑与 2.1.0 一致 |
+| 2.2.1 **当前** | 23 | 293.3 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.1-23/fanta_echo-2.2.1%2B23-arm64.apk) | 应用图标再次更换为新的定制插画（2048×2048 方图居中）；旧式方图、圆形图标与自适应前景五档共 15 个资源同步更新；其余界面、动效与播放逻辑与 2.2.0 一致 |
+| 2.2.0 | 22 | 293.3 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.0-22/fanta_echo-2.2.0%2B22-arm64.apk) | 应用图标换成耳机云朵插画（底色 #6170E6，主体居中）；其余界面、动效与播放逻辑与 2.1.0 一致 |
 | 0.1.1 | 2 | 207.5 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.1-2/fanta_echo-0.1.1%2B2-universal.apk) | 新增整夜长音（26:12 无缝循环）与双实例交叉淡化引擎；修复 play() 挂死与主备交换残包 |
 | 0.1.2 | 3 | 269.7 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.2-3/fanta_echo-0.1.2%2B3-universal.apk) | 银河页接入 O Relax 全量目录：38 张专辑 + 59 条音层，真实封面与官方配色 |
 | 0.1.3 | 4 | 249.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.3-4/fanta_echo-0.1.3%2B4-universal.apk) | 繁星页雨声 21 条下线，改为 mi relax 四场景（夏雨/森林/海洋/炉火）25 条无缝循环 |
@@ -41,6 +42,7 @@
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
+5b656839fc82fcdfefce2b0241ee73186c0cb2e3e6b01b0aa5aa736bbff73a47  fanta_echo-2.2.1+23-arm64.apk
 88f504346dd90360520844d1fd2191eb54a551f8d8d2d87bf2086c1e1c8a9a55  fanta_echo-2.2.0+22-arm64.apk
 be04728230f516243df0c91e886cea2eacc705b48969d0eb733e0a54c7281d23  fanta_echo-2.1.0+21-arm64.apk
 d18818849056ecc6ee36f79e197b2585640b52b3d3bb0ce7127d9b297e50efeb  fanta_echo-2.0.1+20-arm64.apk
