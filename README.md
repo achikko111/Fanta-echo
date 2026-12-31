@@ -17,7 +17,7 @@
 
 | 版本 | 构建 | 大小 | 下载 | 说明 |
 |---|---|---|---|---|
-| 2.2.0 **当前** | 22 | 293.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.0-22/fanta_echo-2.2.0%2B22-arm64.apk) | 应用图标换成耳机云朵插画（底色 #6170E6）；其余界面、动效与播放逻辑与 2.1.0 一致 |
+| 2.2.0 **当前** | 22 | 293.3 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v2.2.0-22/fanta_echo-2.2.0%2B22-arm64.apk) | 应用图标换成耳机云朵插画（底色 #6170E6，主体居中）；其余界面、动效与播放逻辑与 2.1.0 一致 |
 | 0.1.1 | 2 | 207.5 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.1-2/fanta_echo-0.1.1%2B2-universal.apk) | 新增整夜长音（26:12 无缝循环）与双实例交叉淡化引擎；修复 play() 挂死与主备交换残包 |
 | 0.1.2 | 3 | 269.7 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.2-3/fanta_echo-0.1.2%2B3-universal.apk) | 银河页接入 O Relax 全量目录：38 张专辑 + 59 条音层，真实封面与官方配色 |
 | 0.1.3 | 4 | 249.4 MB | [APK](https://github.com/achikko111/Fanta-echo/releases/download/v0.1.3-4/fanta_echo-0.1.3%2B4-universal.apk) | 繁星页雨声 21 条下线，改为 mi relax 四场景（夏雨/森林/海洋/炉火）25 条无缝循环 |
@@ -41,7 +41,7 @@
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-f676e11120eabfd32154358e9355c631ed4b631b60b8ee84f2a33a5ca0b86a42  fanta_echo-2.2.0+22-arm64.apk
+88f504346dd90360520844d1fd2191eb54a551f8d8d2d87bf2086c1e1c8a9a55  fanta_echo-2.2.0+22-arm64.apk
 be04728230f516243df0c91e886cea2eacc705b48969d0eb733e0a54c7281d23  fanta_echo-2.1.0+21-arm64.apk
 d18818849056ecc6ee36f79e197b2585640b52b3d3bb0ce7127d9b297e50efeb  fanta_echo-2.0.1+20-arm64.apk
 7c57456b8c603171c64828b606ef7403c9487c13644c7ef6463e9223f9d2bec5  fanta_echo-2.0.0+19-arm64.apk
